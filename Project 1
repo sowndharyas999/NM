@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Events</title>
+    <link rel="icon" href="img/date.png">
+</head>
+<body bgcolor="black" style="color: white;">
+<center>
+    <h1>Upcoming Events 📅</h1>
+    <p>Don't Miss any of your important events.Here are the important events you have registered for!</p>
+    
+</center>
+<hr>
+<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus ut cumque placeat harum. Optio qui eveniet magni voluptatem ipsam nobis officiis. Porro, praesentium hic eos qui corrupti facilis eligendi neque?
+</p>
+<center>
+<img src="img/event1.png"
+</center>
+<h1>Photo Gallery Event</h1>
+<h2>Free Entry|Free Food|Pets are Not Allowed</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto optio ea debitis corrupti fugit dolores ad quasi modi et incidunt porro sint inventore eaque, blanditiis illum quam suscipit eligendi labore?</p>
+<img src="img/event2.png"
+<center>
+<h3>
+    <a href="https://www.myntra.com/">Fashion Store</a>
+    <p>Free Entry|Free Food|Pets are Not Allowed</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias excepturi quasi totam, nihil quam ipsum culpa eaque doloribus ratione fugit quia necessitatibus at odit magni commodi minus assumenda aliquam repudiandae!</p>
+</h3>
+</center>
+<hr><center>
+<h1>Contact</h1>
+<h2>9043412256|eventcollab@gmail.com</h2>
+<p>1/143,south street , chithamanayakkan patti,virudhunagar(dist)</p>
+</center>
+</body>
+</html>
